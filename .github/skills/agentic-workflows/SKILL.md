@@ -40,6 +40,7 @@ If GitHub API, `gh api`, or GitHub MCP downloads return HTTP 403 (including a to
 - `.github/aw/charts.md`
 - `.github/aw/cli-commands.md`
 - `.github/aw/compat.md`
+- `.github/aw/connectors-authoring.md`
 - `.github/aw/connectors.md`
 - `.github/aw/context.md`
 - `.github/aw/create-agentic-workflow-design.md`
@@ -88,6 +89,7 @@ If GitHub API, `gh api`, or GitHub MCP downloads return HTTP 403 (including a to
 - `.github/aw/maintainer.md`
 - `.github/aw/mcp-clis.md`
 - `.github/aw/memory-stateful-patterns.md`
+- `.github/aw/memory-wiki-comment.md`
 - `.github/aw/memory.md`
 - `.github/aw/messages.md`
 - `.github/aw/multi-agent-research.md`
@@ -96,6 +98,7 @@ If GitHub API, `gh api`, or GitHub MCP downloads return HTTP 403 (including a to
 - `.github/aw/otel.md`
 - `.github/aw/patterns.md`
 - `.github/aw/playwright.md`
+- `.github/aw/pr-finisher.md`
 - `.github/aw/pr-reviewer.md`
 - `.github/aw/release-workflow.md`
 - `.github/aw/repo-factory.md`
